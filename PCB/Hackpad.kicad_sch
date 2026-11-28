@@ -1995,8 +1995,8 @@
 		(uuid "e054fde7-e52d-4d51-992b-c5caf8f3e896")
 	)
 	(rectangle
-		(start 25.4 121.92)
-		(end 154.94 177.8)
+		(start 22.86 107.95)
+		(end 152.4 163.83)
 		(stroke
 			(width 0)
 			(type default)
@@ -2037,7 +2037,7 @@
 		(uuid "58251066-de1c-4c7a-ab04-9264bb3d12fa")
 	)
 	(junction
-		(at 77.47 137.16)
+		(at 77.47 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77578f11-46d8-4b8c-a7af-a9d905f7c75f")
@@ -2055,7 +2055,7 @@
 		(uuid "868e0194-1ba0-41c5-9bc2-0a2161157366")
 	)
 	(junction
-		(at 45.72 137.16)
+		(at 45.72 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "894ca563-50fb-44dd-ae43-f5a80f838201")
@@ -2079,13 +2079,13 @@
 		(uuid "9dc606df-6cc4-4b31-ba92-762663c1d356")
 	)
 	(junction
-		(at 107.95 162.56)
+		(at 107.95 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a33f2187-35c0-4f7f-a75d-5da6f18d58ac")
 	)
 	(junction
-		(at 107.95 137.16)
+		(at 107.95 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8c9457c-0d65-4f24-9bbd-ef0184c83932")
@@ -2109,13 +2109,13 @@
 		(uuid "c38e2e11-2f2e-473e-afe0-c32d9c368817")
 	)
 	(junction
-		(at 77.47 162.56)
+		(at 77.47 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ceb717de-e6d8-4e1a-827b-c35a90459e5c")
 	)
 	(junction
-		(at 45.72 162.56)
+		(at 45.72 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f07513fb-b94a-4189-88ff-c875ca832795")
@@ -2138,7 +2138,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 137.16) (xy 77.47 137.16)
+			(xy 45.72 123.19) (xy 77.47 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2188,7 +2188,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 162.56) (xy 133.35 162.56)
+			(xy 107.95 148.59) (xy 133.35 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2198,7 +2198,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 151.13) (xy 100.33 151.13)
+			(xy 85.09 137.16) (xy 100.33 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2208,7 +2208,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 137.16) (xy 107.95 137.16)
+			(xy 77.47 123.19) (xy 107.95 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2238,7 +2238,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 162.56) (xy 77.47 162.56)
+			(xy 45.72 148.59) (xy 77.47 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2308,7 +2308,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 137.16) (xy 77.47 143.51)
+			(xy 77.47 123.19) (xy 77.47 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2318,7 +2318,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 151.13) (xy 125.73 151.13)
+			(xy 115.57 137.16) (xy 125.73 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2368,7 +2368,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 158.75) (xy 77.47 162.56)
+			(xy 77.47 144.78) (xy 77.47 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2398,7 +2398,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 158.75) (xy 107.95 162.56)
+			(xy 107.95 144.78) (xy 107.95 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2428,7 +2428,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 137.16) (xy 45.72 143.51)
+			(xy 45.72 123.19) (xy 45.72 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2438,7 +2438,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 129.54) (xy 45.72 137.16)
+			(xy 45.72 115.57) (xy 45.72 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2458,7 +2458,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 158.75) (xy 45.72 162.56)
+			(xy 45.72 144.78) (xy 45.72 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2468,7 +2468,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 137.16) (xy 107.95 143.51)
+			(xy 107.95 123.19) (xy 107.95 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2488,7 +2488,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 137.16) (xy 133.35 143.51)
+			(xy 133.35 123.19) (xy 133.35 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2498,7 +2498,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 162.56) (xy 133.35 158.75)
+			(xy 133.35 148.59) (xy 133.35 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2508,7 +2508,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 137.16) (xy 133.35 137.16)
+			(xy 107.95 123.19) (xy 133.35 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2528,7 +2528,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 151.13) (xy 69.85 151.13)
+			(xy 53.34 137.16) (xy 69.85 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2578,7 +2578,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 162.56) (xy 45.72 170.18)
+			(xy 45.72 148.59) (xy 45.72 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2598,7 +2598,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 162.56) (xy 107.95 162.56)
+			(xy 77.47 148.59) (xy 107.95 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2617,7 +2617,7 @@
 		(uuid "ffcedef8-a9c6-41f7-a2d0-bf6371fddef1")
 	)
 	(label "SK6812MINI-E Leds"
-		(at 25.4 121.92 0)
+		(at 25.4 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3018,7 +3018,7 @@
 	)
 	(global_label "WS2812B"
 		(shape input)
-		(at 38.1 151.13 180)
+		(at 38.1 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3028,7 +3028,7 @@
 		)
 		(uuid "cd7df0b5-78d6-4ed2-a9ba-353eba9b6505")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.3459 151.13 0)
+			(at 26.3459 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3460,7 +3460,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 45.72 151.13 0)
+		(at 45.72 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3470,7 +3470,7 @@
 		(dnp no)
 		(uuid "292ebf8e-3a67-4b55-a5a0-d78f9df2ed4a")
 		(property "Reference" "D10"
-			(at 54.102 155.4479 0)
+			(at 54.102 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3480,7 +3480,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 54.102 157.988 0)
+			(at 54.102 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3492,7 +3492,7 @@
 			)
 		)
 		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 46.99 158.75 0)
+			(at 46.99 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3504,7 +3504,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 48.26 160.655 0)
+			(at 48.26 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3516,7 +3516,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 45.72 151.13 0)
+			(at 45.72 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3549,7 +3549,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 107.95 151.13 0)
+		(at 107.95 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3559,7 +3559,7 @@
 		(dnp no)
 		(uuid "2ee97b62-6810-4441-b55f-3226e5eb9e4c")
 		(property "Reference" "D12"
-			(at 116.332 155.4479 0)
+			(at 116.332 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3569,7 +3569,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 116.332 157.988 0)
+			(at 116.332 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3581,7 +3581,7 @@
 			)
 		)
 		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 109.22 158.75 0)
+			(at 109.22 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3593,7 +3593,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 110.49 160.655 0)
+			(at 110.49 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3605,7 +3605,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 107.95 151.13 0)
+			(at 107.95 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4006,7 +4006,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 77.47 151.13 0)
+		(at 77.47 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4016,7 +4016,7 @@
 		(dnp no)
 		(uuid "54b130de-6e41-4b7e-828d-67f1945e8fc8")
 		(property "Reference" "D11"
-			(at 85.852 155.4479 0)
+			(at 85.852 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4026,7 +4026,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 85.852 157.988 0)
+			(at 85.852 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4038,7 +4038,7 @@
 			)
 		)
 		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 78.74 158.75 0)
+			(at 78.74 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,7 +4050,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 80.01 160.655 0)
+			(at 80.01 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4062,7 +4062,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 77.47 151.13 0)
+			(at 77.47 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4199,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 133.35 151.13 0)
+		(at 133.35 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4209,7 +4209,7 @@
 		(dnp no)
 		(uuid "5ecbafb9-6c1a-4bde-a27d-38ada7cc1fdd")
 		(property "Reference" "D13"
-			(at 141.732 155.4479 0)
+			(at 141.732 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4219,7 +4219,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 141.732 157.988 0)
+			(at 141.732 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4231,7 +4231,7 @@
 			)
 		)
 		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 134.62 158.75 0)
+			(at 134.62 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4243,7 +4243,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 135.89 160.655 0)
+			(at 135.89 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4255,7 +4255,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 133.35 151.13 0)
+			(at 133.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4496,7 +4496,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 170.18 0)
+		(at 45.72 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4507,7 +4507,7 @@
 		(fields_autoplaced yes)
 		(uuid "730cc032-1dab-44fa-9ac3-0e41d2b1b4ee")
 		(property "Reference" "#PWR08"
-			(at 45.72 176.53 0)
+			(at 45.72 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4518,7 +4518,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 175.26 0)
+			(at 45.72 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4528,7 +4528,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 170.18 0)
+			(at 45.72 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4539,7 +4539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 170.18 0)
+			(at 45.72 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4550,7 +4550,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 170.18 0)
+			(at 45.72 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5292,7 +5292,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 45.72 129.54 0)
+		(at 45.72 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5303,7 +5303,7 @@
 		(fields_autoplaced yes)
 		(uuid "c19084dc-2e5d-4c25-8252-696ee7c30141")
 		(property "Reference" "#PWR06"
-			(at 45.72 133.35 0)
+			(at 45.72 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5314,7 +5314,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 45.72 124.46 0)
+			(at 45.72 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5324,7 +5324,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 129.54 0)
+			(at 45.72 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5335,7 +5335,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 129.54 0)
+			(at 45.72 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5346,7 +5346,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 45.72 129.54 0)
+			(at 45.72 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
