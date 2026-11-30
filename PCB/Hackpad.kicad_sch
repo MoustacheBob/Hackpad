@@ -1959,7 +1959,7 @@
 		)
 	)
 	(rectangle
-		(start 181.61 121.92)
+		(start 181.61 120.65)
 		(end 218.44 142.24)
 		(stroke
 			(width 0)
@@ -2208,6 +2208,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 125.73) (xy 184.15 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31edd9e6-0fae-4636-bc84-7fdb8d1c3e89")
+	)
+	(wire
+		(pts
 			(xy 77.47 123.19) (xy 107.95 123.19)
 		)
 		(stroke
@@ -2215,6 +2225,16 @@
 			(type default)
 		)
 		(uuid "3250e5d0-e668-4912-9e03-66ef023ba108")
+	)
+	(wire
+		(pts
+			(xy 184.15 125.73) (xy 198.12 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "350a71a3-bb7d-4dde-8028-d4f3e0701293")
 	)
 	(wire
 		(pts
@@ -2258,13 +2278,13 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 133.35) (xy 196.85 133.35)
+			(xy 198.12 128.27) (xy 190.5 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4af0f117-00d1-4df4-9e75-73451c753691")
+		(uuid "4a4aa302-9b1a-4219-a3d0-02cc725fd77b")
 	)
 	(wire
 		(pts
@@ -2305,6 +2325,16 @@
 			(type default)
 		)
 		(uuid "5ad9a9a7-ce3b-410d-89d9-322451fc9cea")
+	)
+	(wire
+		(pts
+			(xy 190.5 124.46) (xy 190.5 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fa33b42-80b9-4d18-a5c5-c6ddf72fec4e")
 	)
 	(wire
 		(pts
@@ -2388,16 +2418,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 135.89) (xy 195.58 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78739856-4533-43bb-a1f4-4878f75ab64e")
-	)
-	(wire
-		(pts
 			(xy 107.95 144.78) (xy 107.95 148.59)
 		)
 		(stroke
@@ -2475,16 +2495,6 @@
 			(type default)
 		)
 		(uuid "aca39df5-086e-414d-b09b-f52c9de34d12")
-	)
-	(wire
-		(pts
-			(xy 191.77 130.81) (xy 196.85 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afa82508-5878-4b23-a31f-d2cae3627fe9")
 	)
 	(wire
 		(pts
@@ -2730,7 +2740,7 @@
 	)
 	(global_label "Oled_SCL"
 		(shape input)
-		(at 39.37 64.77 180)
+		(at 39.37 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2740,7 +2750,7 @@
 		)
 		(uuid "2ce9798b-391d-4f7a-a780-8aeaec7ce098")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.6763 64.77 0)
+			(at 27.6158 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2778,7 +2788,7 @@
 	)
 	(global_label "Oled_SDA"
 		(shape input)
-		(at 39.37 67.31 180)
+		(at 39.37 64.77 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2788,7 +2798,7 @@
 		)
 		(uuid "497960d2-ce38-44f8-a855-fb925a9b0560")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.6158 67.31 0)
+			(at 27.6763 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2802,7 +2812,7 @@
 	)
 	(global_label "Oled_SCL"
 		(shape input)
-		(at 196.85 128.27 180)
+		(at 198.12 130.81 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2812,7 +2822,7 @@
 		)
 		(uuid "66179c29-075f-453c-bc18-ae23fb492a9c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.1563 128.27 0)
+			(at 186.3658 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2898,7 +2908,7 @@
 	)
 	(global_label "Oled_SDA"
 		(shape input)
-		(at 196.85 125.73 180)
+		(at 198.12 133.35 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2908,7 +2918,7 @@
 		)
 		(uuid "764de71b-365b-4d92-8074-40fc35abe510")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.0958 125.73 0)
+			(at 186.4263 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4862,7 +4872,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 191.77 130.81 90)
+		(at 190.5 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4873,7 +4883,7 @@
 		(fields_autoplaced yes)
 		(uuid "88522b0c-e0c4-47f9-a261-2aa515fc8f3e")
 		(property "Reference" "#PWR05"
-			(at 195.58 130.81 0)
+			(at 190.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4884,7 +4894,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 187.96 130.8099 90)
+			(at 193.04 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4895,7 +4905,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 130.81 0)
+			(at 190.5 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4906,7 +4916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 130.81 0)
+			(at 190.5 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4917,7 +4927,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 191.77 130.81 0)
+			(at 190.5 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5632,7 +5642,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 135.89 0)
+		(at 184.15 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5642,7 +5652,7 @@
 		(dnp no)
 		(uuid "ccb5493f-3f34-4ec1-ad1d-1bfef061bcee")
 		(property "Reference" "#PWR04"
-			(at 195.58 142.24 0)
+			(at 184.15 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5653,7 +5663,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 139.954 0)
+			(at 184.15 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5663,7 +5673,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 135.89 0)
+			(at 184.15 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5674,7 +5684,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 135.89 0)
+			(at 184.15 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5685,7 +5695,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 135.89 0)
+			(at 184.15 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6026,7 +6036,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 201.93 128.27 0)
+		(at 203.2 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6037,7 +6047,7 @@
 		(fields_autoplaced yes)
 		(uuid "e5c19cc3-5ef9-45f7-8d51-73598eb72ab2")
 		(property "Reference" "Oled_Conn1"
-			(at 204.47 128.2699 0)
+			(at 205.74 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6048,7 +6058,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 204.47 130.8099 0)
+			(at 205.74 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6059,7 +6069,7 @@
 			)
 		)
 		(property "Footprint" "Oled-SSD1306 0.91'':SSD1306-0.91-OLED-4pin-128x32"
-			(at 201.93 128.27 0)
+			(at 203.2 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6070,7 +6080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 128.27 0)
+			(at 203.2 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6081,7 +6091,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 201.93 128.27 0)
+			(at 203.2 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
