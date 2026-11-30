@@ -411,6 +411,160 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Small_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "r resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_US_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:RotaryEncoder_Switch"
 			(pin_names
 				(offset 0.254)
@@ -1424,6 +1578,184 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -1959,8 +2291,8 @@
 		)
 	)
 	(rectangle
-		(start 181.61 120.65)
-		(end 218.44 142.24)
+		(start 219.71 111.76)
+		(end 256.54 133.35)
 		(stroke
 			(width 0)
 			(type default)
@@ -1969,6 +2301,18 @@
 			(type none)
 		)
 		(uuid "328b688d-eab5-4a53-962b-86a57d562ad1")
+	)
+	(rectangle
+		(start 38.1 119.38)
+		(end 64.77 153.67)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "39ea1157-8f39-4053-a777-3ffeb3600ba2")
 	)
 	(rectangle
 		(start 116.84 17.78)
@@ -1996,7 +2340,7 @@
 	)
 	(rectangle
 		(start 22.86 107.95)
-		(end 152.4 163.83)
+		(end 184.15 163.83)
 		(stroke
 			(width 0)
 			(type default)
@@ -2037,7 +2381,13 @@
 		(uuid "58251066-de1c-4c7a-ab04-9264bb3d12fa")
 	)
 	(junction
-		(at 77.47 123.19)
+		(at 39.37 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a475c4b-e7ef-4b4a-807f-2dc0da882ba8")
+	)
+	(junction
+		(at 104.14 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77578f11-46d8-4b8c-a7af-a9d905f7c75f")
@@ -2055,7 +2405,13 @@
 		(uuid "868e0194-1ba0-41c5-9bc2-0a2161157366")
 	)
 	(junction
-		(at 45.72 123.19)
+		(at 63.5 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8914e9b9-efea-46d3-baee-23b4cc727663")
+	)
+	(junction
+		(at 72.39 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "894ca563-50fb-44dd-ae43-f5a80f838201")
@@ -2079,13 +2435,13 @@
 		(uuid "9dc606df-6cc4-4b31-ba92-762663c1d356")
 	)
 	(junction
-		(at 107.95 148.59)
+		(at 134.62 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a33f2187-35c0-4f7f-a75d-5da6f18d58ac")
 	)
 	(junction
-		(at 107.95 123.19)
+		(at 134.62 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8c9457c-0d65-4f24-9bbd-ef0184c83932")
@@ -2109,13 +2465,13 @@
 		(uuid "c38e2e11-2f2e-473e-afe0-c32d9c368817")
 	)
 	(junction
-		(at 77.47 148.59)
+		(at 104.14 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ceb717de-e6d8-4e1a-827b-c35a90459e5c")
 	)
 	(junction
-		(at 45.72 148.59)
+		(at 72.39 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f07513fb-b94a-4189-88ff-c875ca832795")
@@ -2138,7 +2494,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 123.19) (xy 77.47 123.19)
+			(xy 72.39 123.19) (xy 104.14 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2155,6 +2511,16 @@
 			(type default)
 		)
 		(uuid "19318fdc-4d5e-4c74-bf93-dff051f577d1")
+	)
+	(wire
+		(pts
+			(xy 35.56 137.16) (xy 39.37 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e7ba95e-c820-4993-aff9-f8dcb63cb118")
 	)
 	(wire
 		(pts
@@ -2188,7 +2554,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 148.59) (xy 133.35 148.59)
+			(xy 134.62 148.59) (xy 160.02 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2198,7 +2564,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 137.16) (xy 100.33 137.16)
+			(xy 111.76 137.16) (xy 127 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2208,7 +2574,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 125.73) (xy 184.15 127)
+			(xy 222.25 116.84) (xy 222.25 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2218,7 +2584,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 123.19) (xy 107.95 123.19)
+			(xy 104.14 123.19) (xy 134.62 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2228,7 +2594,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 125.73) (xy 198.12 125.73)
+			(xy 222.25 116.84) (xy 236.22 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2258,7 +2624,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 148.59) (xy 77.47 148.59)
+			(xy 72.39 148.59) (xy 104.14 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2278,7 +2644,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 128.27) (xy 190.5 128.27)
+			(xy 236.22 119.38) (xy 228.6 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2328,7 +2694,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 124.46) (xy 190.5 128.27)
+			(xy 228.6 115.57) (xy 228.6 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2338,7 +2704,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 123.19) (xy 77.47 129.54)
+			(xy 104.14 123.19) (xy 104.14 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2348,7 +2714,17 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 137.16) (xy 125.73 137.16)
+			(xy 39.37 137.16) (xy 39.37 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ffb7746-0883-45b7-a690-61d00dd0fba2")
+	)
+	(wire
+		(pts
+			(xy 142.24 137.16) (xy 152.4 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2365,6 +2741,26 @@
 			(type default)
 		)
 		(uuid "670d6b6f-0102-43d4-9275-367bb6805011")
+	)
+	(wire
+		(pts
+			(xy 63.5 137.16) (xy 64.77 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67531b73-cff7-4db0-81a5-c47974769148")
+	)
+	(wire
+		(pts
+			(xy 39.37 152.4) (xy 44.45 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c8d3e4a-00e7-427e-8782-87e3dcfdc8dc")
 	)
 	(wire
 		(pts
@@ -2398,7 +2794,17 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 144.78) (xy 77.47 148.59)
+			(xy 46.99 128.27) (xy 46.99 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72a66183-547d-41d8-84f2-d63032edcb85")
+	)
+	(wire
+		(pts
+			(xy 104.14 144.78) (xy 104.14 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2418,7 +2824,17 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 144.78) (xy 107.95 148.59)
+			(xy 54.61 137.16) (xy 63.5 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7831e44b-85f5-4ec0-bb1c-50246abbc84b")
+	)
+	(wire
+		(pts
+			(xy 134.62 144.78) (xy 134.62 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2438,6 +2854,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 137.16) (xy 63.5 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85b05752-29cb-4e3a-a69a-1d2c8c1c855e")
+	)
+	(wire
+		(pts
 			(xy 132.08 54.61) (xy 152.4 54.61)
 		)
 		(stroke
@@ -2448,7 +2874,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 123.19) (xy 45.72 129.54)
+			(xy 72.39 123.19) (xy 72.39 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2458,13 +2884,23 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 115.57) (xy 45.72 123.19)
+			(xy 72.39 115.57) (xy 72.39 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9318e894-822e-4b19-82b6-4a61fb8e6aab")
+	)
+	(wire
+		(pts
+			(xy 46.99 144.78) (xy 46.99 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c1943e4-869c-47c9-9f36-2744514df85f")
 	)
 	(wire
 		(pts
@@ -2478,7 +2914,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 144.78) (xy 45.72 148.59)
+			(xy 72.39 144.78) (xy 72.39 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2488,7 +2924,17 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 123.19) (xy 107.95 129.54)
+			(xy 54.61 152.4) (xy 63.5 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8d0bbf5-dad1-4dd3-b835-d339b5cc4639")
+	)
+	(wire
+		(pts
+			(xy 134.62 123.19) (xy 134.62 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2498,7 +2944,17 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 123.19) (xy 133.35 129.54)
+			(xy 46.99 148.59) (xy 72.39 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae116b8c-d178-4a9f-851b-cd39c1cbbe93")
+	)
+	(wire
+		(pts
+			(xy 160.02 123.19) (xy 160.02 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2508,7 +2964,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 148.59) (xy 133.35 144.78)
+			(xy 160.02 148.59) (xy 160.02 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2518,7 +2974,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 123.19) (xy 133.35 123.19)
+			(xy 134.62 123.19) (xy 160.02 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2538,13 +2994,23 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 137.16) (xy 69.85 137.16)
+			(xy 80.01 137.16) (xy 96.52 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d93825a2-b6e1-4db1-b812-9e1466ecba73")
+	)
+	(wire
+		(pts
+			(xy 46.99 123.19) (xy 72.39 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da144911-54b2-48da-a116-758d916f110d")
 	)
 	(wire
 		(pts
@@ -2588,7 +3054,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 148.59) (xy 45.72 156.21)
+			(xy 72.39 148.59) (xy 72.39 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2608,7 +3074,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 148.59) (xy 107.95 148.59)
+			(xy 104.14 148.59) (xy 134.62 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2637,7 +3103,7 @@
 		(uuid "0d90f438-858a-4bb8-b1af-026a3b1d95f8")
 	)
 	(label "Oled Connector"
-		(at 182.88 120.65 0)
+		(at 220.98 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2655,6 +3121,16 @@
 			(justify left bottom)
 		)
 		(uuid "3aad30b7-b429-47c2-95c3-36ec6ad16d27")
+	)
+	(label "Sacrificial LED"
+		(at 38.1 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8dbd054-0783-4257-b0b7-75e69e294c9c")
 	)
 	(label "KEyboard Matrix"
 		(at 118.11 16.51 0)
@@ -2812,7 +3288,7 @@
 	)
 	(global_label "Oled_SCL"
 		(shape input)
-		(at 198.12 130.81 180)
+		(at 236.22 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2822,7 +3298,7 @@
 		)
 		(uuid "66179c29-075f-453c-bc18-ae23fb492a9c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.3658 130.81 0)
+			(at 224.4658 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2908,7 +3384,7 @@
 	)
 	(global_label "Oled_SDA"
 		(shape input)
-		(at 198.12 133.35 180)
+		(at 236.22 124.46 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2918,7 +3394,7 @@
 		)
 		(uuid "764de71b-365b-4d92-8074-40fc35abe510")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.4263 133.35 0)
+			(at 224.5263 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,7 +3504,7 @@
 	)
 	(global_label "WS2812B"
 		(shape input)
-		(at 38.1 137.16 180)
+		(at 35.56 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3038,7 +3514,7 @@
 		)
 		(uuid "cd7df0b5-78d6-4ed2-a9ba-353eba9b6505")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.3459 137.16 0)
+			(at 23.8059 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3226,7 +3702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3470,7 +3946,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 45.72 137.16 0)
+		(at 72.39 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3480,7 +3956,7 @@
 		(dnp no)
 		(uuid "292ebf8e-3a67-4b55-a5a0-d78f9df2ed4a")
 		(property "Reference" "D10"
-			(at 54.102 141.4779 0)
+			(at 80.772 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3490,7 +3966,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 54.102 144.018 0)
+			(at 80.772 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3501,8 +3977,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 46.99 144.78 0)
+		(property "Footprint" "Sk6812_MiniE_fixed_3DModel:SK6812MINI-E_fixed"
+			(at 73.66 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3514,7 +3990,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 48.26 146.685 0)
+			(at 74.93 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3526,7 +4002,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 45.72 137.16 0)
+			(at 72.39 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3559,7 +4035,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 107.95 137.16 0)
+		(at 134.62 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3569,7 +4045,7 @@
 		(dnp no)
 		(uuid "2ee97b62-6810-4441-b55f-3226e5eb9e4c")
 		(property "Reference" "D12"
-			(at 116.332 141.4779 0)
+			(at 143.002 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3579,7 +4055,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 116.332 144.018 0)
+			(at 143.002 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3590,8 +4066,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 109.22 144.78 0)
+		(property "Footprint" "Sk6812_MiniE_fixed_3DModel:SK6812MINI-E_fixed"
+			(at 135.89 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3603,7 +4079,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 110.49 146.685 0)
+			(at 137.16 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +4091,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 107.95 137.16 0)
+			(at 134.62 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3678,7 +4154,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 147.32 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3966,7 +4442,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4016,7 +4492,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 77.47 137.16 0)
+		(at 104.14 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4026,7 +4502,7 @@
 		(dnp no)
 		(uuid "54b130de-6e41-4b7e-828d-67f1945e8fc8")
 		(property "Reference" "D11"
-			(at 85.852 141.4779 0)
+			(at 112.522 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4036,7 +4512,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 85.852 144.018 0)
+			(at 112.522 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4047,8 +4523,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 78.74 144.78 0)
+		(property "Footprint" "Sk6812_MiniE_fixed_3DModel:SK6812MINI-E_fixed"
+			(at 105.41 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4060,7 +4536,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 80.01 146.685 0)
+			(at 106.68 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4072,7 +4548,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 77.47 137.16 0)
+			(at 104.14 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4209,7 +4685,7 @@
 	)
 	(symbol
 		(lib_id "Hackclub care package:SK6812MINI-E")
-		(at 133.35 137.16 0)
+		(at 160.02 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4219,7 +4695,7 @@
 		(dnp no)
 		(uuid "5ecbafb9-6c1a-4bde-a27d-38ada7cc1fdd")
 		(property "Reference" "D13"
-			(at 141.732 141.4779 0)
+			(at 168.402 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4229,7 +4705,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 141.732 144.018 0)
+			(at 168.402 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4240,8 +4716,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Hackclub Care Package:SK6812MINI-E_fixed"
-			(at 134.62 144.78 0)
+		(property "Footprint" "Sk6812_MiniE_fixed_3DModel:SK6812MINI-E_fixed"
+			(at 161.29 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4253,7 +4729,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
-			(at 135.89 146.685 0)
+			(at 162.56 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,7 +4741,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 133.35 137.16 0)
+			(at 160.02 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4506,7 +4982,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 156.21 0)
+		(at 72.39 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4517,7 +4993,7 @@
 		(fields_autoplaced yes)
 		(uuid "730cc032-1dab-44fa-9ac3-0e41d2b1b4ee")
 		(property "Reference" "#PWR08"
-			(at 45.72 162.56 0)
+			(at 72.39 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4528,7 +5004,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 161.29 0)
+			(at 72.39 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4538,7 +5014,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 156.21 0)
+			(at 72.39 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4549,7 +5025,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 156.21 0)
+			(at 72.39 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4560,7 +5036,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 156.21 0)
+			(at 72.39 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4614,7 +5090,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 147.32 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -4872,7 +5348,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 190.5 124.46 0)
+		(at 228.6 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4883,7 +5359,7 @@
 		(fields_autoplaced yes)
 		(uuid "88522b0c-e0c4-47f9-a261-2aa515fc8f3e")
 		(property "Reference" "#PWR05"
-			(at 190.5 128.27 0)
+			(at 228.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4894,7 +5370,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 193.04 123.1899 0)
+			(at 231.14 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4905,7 +5381,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 124.46 0)
+			(at 228.6 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +5392,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 124.46 0)
+			(at 228.6 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4927,7 +5403,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 190.5 124.46 0)
+			(at 228.6 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5143,6 +5619,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 49.53 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "972035b7-8fae-4757-b524-be8939af112f")
+		(property "Reference" "JP1"
+			(at 49.53 155.702 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 49.53 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "WireJumper:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 49.53 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 49.53 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0e7be7ae-9b87-4c27-ad49-6d6a4898d6dc")
+		)
+		(pin "1"
+			(uuid "b491fb2b-3c2d-4147-9ffb-9372c0d4b161")
+		)
+		(instances
+			(project "Hackpad"
+				(path "/a2e88c70-fe92-4cc0-a429-67ff3b731e6c"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 189.23 67.31 0)
 		(unit 1)
@@ -5174,7 +5729,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 189.23 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5302,7 +5857,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 45.72 115.57 0)
+		(at 72.39 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5313,7 +5868,7 @@
 		(fields_autoplaced yes)
 		(uuid "c19084dc-2e5d-4c25-8252-696ee7c30141")
 		(property "Reference" "#PWR06"
-			(at 45.72 119.38 0)
+			(at 72.39 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5324,7 +5879,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 45.72 110.49 0)
+			(at 72.39 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5334,7 +5889,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 115.57 0)
+			(at 72.39 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5345,7 +5900,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 115.57 0)
+			(at 72.39 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5356,7 +5911,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 45.72 115.57 0)
+			(at 72.39 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5488,7 +6043,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 189.23 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5641,8 +6196,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 184.15 127 0)
+		(lib_id "Device:R_Small_US")
+		(at 46.99 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5650,30 +6205,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ccb5493f-3f34-4ec1-ad1d-1bfef061bcee")
-		(property "Reference" "#PWR04"
-			(at 184.15 133.35 0)
-			(hide yes)
+		(uuid "cc348062-614a-4a38-909d-3f349575d388")
+		(property "Reference" "R1"
+			(at 49.022 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 184.15 131.064 0)
+		(property "Value" "470"
+			(at 48.768 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 184.15 127 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 46.99 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5684,7 +6240,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 127 0)
+			(at 46.99 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 46.99 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c28a385e-37ec-476f-9199-4567e6ca5d58")
+		)
+		(pin "2"
+			(uuid "a25092ca-819d-4870-8315-fbe71fc23eb2")
+		)
+		(instances
+			(project "Hackpad"
+				(path "/a2e88c70-fe92-4cc0-a429-67ff3b731e6c"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 222.25 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ccb5493f-3f34-4ec1-ad1d-1bfef061bcee")
+		(property "Reference" "#PWR04"
+			(at 222.25 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 222.25 122.174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5695,7 +6331,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 127 0)
+			(at 222.25 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5828,7 +6464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 167.64 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5955,6 +6591,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Hackclub care package:SK6812MINI-E")
+		(at 46.99 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddae6071-ca43-4ad8-bd99-641527551ad9")
+		(property "Reference" "D14"
+			(at 55.372 141.4779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 55.372 144.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "Sk6812_MiniE_fixed_3DModel:SK6812MINI-E_fixed"
+			(at 48.26 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 49.53 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 46.99 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "07d8d2fe-b0b0-4e70-9abb-b4da408f93c1")
+		)
+		(pin "3"
+			(uuid "a119e023-f027-4a0f-9125-384f4117e2b4")
+		)
+		(pin "1"
+			(uuid "56903b33-83bc-4f87-9b90-d8f7d1ed8db6")
+		)
+		(pin "4"
+			(uuid "f0f87e25-5802-412f-8d34-8d8a33da6d8b")
+		)
+		(instances
+			(project "Hackpad"
+				(path "/a2e88c70-fe92-4cc0-a429-67ff3b731e6c"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 167.64 49.53 0)
 		(unit 1)
@@ -5986,7 +6711,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+		(property "Footprint" "MX_Switch_3DModel:SW_MX_1u"
 			(at 167.64 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6036,7 +6761,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 203.2 128.27 0)
+		(at 241.3 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6047,7 +6772,7 @@
 		(fields_autoplaced yes)
 		(uuid "e5c19cc3-5ef9-45f7-8d51-73598eb72ab2")
 		(property "Reference" "Oled_Conn1"
-			(at 205.74 128.2699 0)
+			(at 243.84 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6058,7 +6783,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 205.74 130.8099 0)
+			(at 243.84 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6069,7 +6794,7 @@
 			)
 		)
 		(property "Footprint" "Oled-SSD1306 0.91'':SSD1306-0.91-OLED-4pin-128x32"
-			(at 203.2 128.27 0)
+			(at 241.3 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6080,7 +6805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 128.27 0)
+			(at 241.3 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6091,7 +6816,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 203.2 128.27 0)
+			(at 241.3 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

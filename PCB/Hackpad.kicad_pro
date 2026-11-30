@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -665,7 +665,7 @@
         "uuid": "a2e88c70-fe92-4cc0-a429-67ff3b731e6c"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-8,D1-13,J1,Oled_Conn1,SW1-10,U1",
+    "used_designators": "#FLG1-2,#PWR1-8,D1-14,J1,JP1,Oled_Conn1,R1,SW1-10,U1",
     "variants": []
   },
   "sheets": [
