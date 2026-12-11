@@ -33,3 +33,12 @@ F : Repeat last key
 G : media prev Track
 H : media pause/play
 I : media next Track
+
+
+## Case
+
+![Case Top view](Gallery/cad/Hackpad_Case_render2.png)
+
+Consits of a Bottom, a Middle Key Plate and a Top plate.
+Bottom And Key Plate are screwed Together, throught the PCB wit Heatset Inserts set into the Holes on the Bottom (M3 x 16mm Screws).
+Ky PLate and Top are glued together using connection_piece.step to keep them aligned. Note that Key Plate needs to be put below the switches when soldering.
