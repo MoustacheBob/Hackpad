@@ -45,7 +45,7 @@ Key PLate and Top are glued together using connection_piece.step to keep them al
 
 On the PCB, there is a place for a resistor and a a 5th LED. These are ONLY for if you have trouble with powering the LEDs with 5V and giving them 3.3V logic (technically out of spec). This path can be shorted with a short wire across the 2 jumper pads. The 5th Led wpuld act as a sacrificial, to boost the logic voltage of the others. Leave those parts unsoldered if you dont have any problems. Dont short the Jumpers and connect the 5th led at the same time!
 
-##BoM
+## BoM
 
 | Part | Amount | Source|
 | :--- | ---: | --- |
