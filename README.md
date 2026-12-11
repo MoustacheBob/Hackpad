@@ -47,8 +47,8 @@ On the PCB, there is a place for a resistor and a a 5th LED. These are ONLY for 
 
 ##BoM
 
-| Part | Amount | Source |
-| :——- | ——-: | ——- |
+| Part | Amount | Source|
+| :--- | ---: | --- |
 | Seeeduino Xiao RP2040 | 1x | Hackpad Kit |
 | MX-Style switches + Keycaps | 8x | Hackpad Kit |
 | EC11E Rotary Encoder | 1x | Hackpad Kit |
